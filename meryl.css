@@ -1,0 +1,34 @@
+@keyframes Meryl{
+0% {
+        background-color: purple;
+    }
+
+    25% {
+        background-color: blue
+    }
+
+    50% { background-color: aqua;}
+    100%{background-color: yellow;}
+}
+
+@keyframes purple{
+    0% {
+        background-color: red;
+    }
+
+    25% {
+        background-color: yellow;
+    }
+
+    50% {
+        background-color: orange;
+    }
+
+    100% {
+        background-color:orangered;
+    }
+}
+body {
+    animation-name:purple;
+    animation-duration: 10s;
+}
